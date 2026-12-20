@@ -1,0 +1,41 @@
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Large model artifacts and temporary training outputs
+checkpoints/
+models/
+*.ckpt
+*.pth
+*.pt
+*.npz
+*.onnx
+*.zip
+
+# Local datasets and personal videos
+data/
+datasets/
+clips/
+videos/
+*.mp4
+*.mov
+*.avi
+
+# Downloaded third-party code and runtime files
+repos/
+eb_jepa/
+runs/
+wandb/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
