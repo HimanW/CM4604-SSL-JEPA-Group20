@@ -1,0 +1,21 @@
+Epochs 20, batch 256
+
+TABLE 4 | accuracy % | hours | batch | peak GB | seeds
+Image JEPA, EB-JEPA (2026) | 73.44 ± 0.63 | 0.47 ± 0.01 | 256 | 1.63 ± 0.00 | [0, 1, 2]
+Image JEPA, regulariser off | 38.78 ± 0.30 | 0.47 ± 0.01 | 256 | 1.63 ± 0.00 | [0, 1, 2]
+
+COLLAPSE | space | mean std | normalised std | effective rank (max)
+Image JEPA, EB-JEPA (2026) | projections | 0.9820 ± 0.0044 | 0.9883 ± 0.0023 | 34.4 ± 1.0 (128)
+Image JEPA, EB-JEPA (2026) | features | 0.6916 ± 0.0362 | 0.5568 ± 0.0117 | 114.1 ± 0.9 (512)
+Image JEPA, regulariser off | projections | 0.0015 ± 0.0001 | 0.1121 ± 0.0078 | 28.0 ± 2.5 (128)
+Image JEPA, regulariser off | features | 1.0115 ± 0.1213 | 0.5626 ± 0.0165 | 32.4 ± 1.4 (512)
+
+PER SEED
+ablation_bs256_ep20_seed0: 38.89%
+ablation_bs256_ep20_seed1: 38.44%
+ablation_bs256_ep20_seed2: 39.01%
+jepa_bs256_ep20_seed0: 74.05%
+jepa_bs256_ep20_seed1: 72.79%
+jepa_bs256_ep20_seed2: 73.49%
+
+ENVIRONMENT Python 3.13.16, PyTorch 2.11.0+cu130, torchvision 0.26.0+cu130, CUDA 13.0, GPU Tesla T4
