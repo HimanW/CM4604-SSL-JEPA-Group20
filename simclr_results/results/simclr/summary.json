@@ -1,0 +1,15 @@
+{
+  "method": "SimCLR (2020)",
+  "probe_top1_mean": 73.30333193143208,
+  "probe_top1_std": 0.17987718938036917,
+  "pretrain_hours_mean": 0.5227585978198933,
+  "batch_size": 256,
+  "peak_gpu_gb_max": 1.3171486854553223,
+  "negatives": "Yes",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 20
+}
